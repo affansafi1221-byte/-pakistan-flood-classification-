@@ -109,5 +109,4 @@ The predicted label for each event is saved in `results/predictions.csv`.
 
 ## 12. Author
 
-**Your Name**, BS Computer Science
-GitHub: `your-username`
+Safeeullah , BS Computer Science
